@@ -134,25 +134,25 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #b07219; 
-  width: 79.789%;
+  width: 79.794%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 10.694%;
+  width: 10.691%;
 " class="progress-item"></span><span style="
   background-color: #f7523f; 
-  width: 2.096%;
+  width: 2.095%;
 " class="progress-item"></span><span style="
   background-color: #4F5D95; 
-  width: 1.585%;
+  width: 1.584%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
   width: 1.451%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 0.995%;
+  width: 0.994%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 0.757%;
+  width: 0.756%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
   width: 0.716%;
@@ -167,7 +167,7 @@ div.ellipsis {
   width: 0.264%;
 " class="progress-item"></span><span style="
   background-color: #000080; 
-  width: 0.138%;
+  width: 0.137%;
 " class="progress-item"></span><span style="
   background-color: #ff3e00; 
   width: 0.134%;
